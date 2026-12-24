@@ -7,6 +7,7 @@
 Building interactive 3D wellbore & reservoir simulators, desktop engineering studios, and Python calculation tools for upstream and midstream petroleum engineering.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Omar--Yilmaz-181717?style=flat-square&logo=github)](https://github.com/Omar-Yilmaz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20Yilmaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-yilmaz-04082a338/)
 ![Location](https://img.shields.io/badge/Location-Kirkuk%2C%20Iraq-0F4C81?style=flat-square)
 ![Focus](https://img.shields.io/badge/Focus-Petroleum%20Engineering%20Software-1E6091?style=flat-square)
 
